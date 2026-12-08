@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="76" viewBox="0 0 360 76" fill="none">
+  <rect x="2" y="2" width="72" height="72" rx="20" fill="#126B57"/>
+  <path d="M37 13h19a9 9 0 0 1 9 9v14a9 9 0 0 1-9 9h-5l-8 7v-7h-6a9 9 0 0 1-9-9V22a9 9 0 0 1 9-9Z" fill="#A9DEC1"/>
+  <path d="M17 26h20a9 9 0 0 1 9 9v14a9 9 0 0 1-9 9h-5l-8 7v-7h-7a9 9 0 0 1-9-9V35a9 9 0 0 1 9-9Z" fill="#FFF"/>
+  <circle cx="21" cy="42" r="2.2" fill="#126B57"/>
+  <circle cx="29" cy="42" r="2.2" fill="#126B57"/>
+  <circle cx="37" cy="42" r="2.2" fill="#126B57"/>
+  <text x="91" y="51" fill="#172B25" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-1.4">ChatsWrap</text>
+</svg>

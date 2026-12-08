@@ -1,0 +1,23 @@
+{
+  "name": "chatswrap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check database.mjs && node --check app.js",
+    "format": "prettier --write app.js server.mjs database.mjs styles.css index.html README.md package.json package-lock.json docker-compose.yml",
+    "format:check": "prettier --check app.js server.mjs database.mjs styles.css index.html README.md package.json package-lock.json docker-compose.yml"
+  },
+  "dependencies": {
+    "emoji-picker-element": "1.30.0",
+    "emoji-picker-element-data": "1.9.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}

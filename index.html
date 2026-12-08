@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#126b57" />
+    <title>ChatsWrap - your classroom, together</title>
+    <meta
+      name="description"
+      content="ChatsWrap brings classroom conversations, stories, meetings, and polls
+      together in one welcoming space for school communities."
+    />
+    <meta property="og:title" content="ChatsWrap - your classroom, together" />
+    <meta
+      property="og:description"
+      content="A shared space for classroom conversations, stories, meetings, and polls."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <input id="photo-input" type="file" accept="image/*" hidden />
+    <input id="camera-input" type="file" accept="image/*" capture="environment" hidden />
+    <input id="sticker-input" type="file" accept="image/*" hidden />
+    <input
+      id="file-input"
+      type="file"
+      accept="image/*,audio/*,application/pdf,text/plain,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.csv,.zip"
+      hidden
+    />
+    <input id="background-input" type="file" accept="image/*" hidden />
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/node_modules/emoji-picker-element/index.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
