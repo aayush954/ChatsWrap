@@ -276,10 +276,6 @@ Run the source syntax checks with:
 npm run check
 ```
 
-## Contributing
-
-Contributions should preserve the prototype’s documented limits and avoid describing planned capabilities as production-ready. Before proposing deployment or data-handling changes, update this README to reflect the actual implementation.
-
 ## License
 
 No license information was included in the supplied README. Add the project’s chosen license here before distributing or reusing the code publicly.
